@@ -1,0 +1,8 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SheetCalc</title>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@500;700;800&family=Source+Code+Pro:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><div class="brand"><svg width="26" height="26" viewBox="0 0 26 26"><rect x="2" y="2" width="22" height="22" rx="4" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M2 10h22M2 17h22M10 2v22" stroke="var(--a)" stroke-width="2"/></svg>SheetCalc</div><button id="theme" aria-label="Toggle theme">◐</button></header>
+<div class="fx"><span id="ref">A1</span><i>fx</i><input id="bar" spellcheck="false"><em id="msg"></em></div>
+<div class="wrap"><table id="grid"></table></div>
+<p class="hint">Click a cell and type. Formulas start with =, for example =SUM(B2:B6) or =IF(B10>0,1,0). Press Enter to commit, Escape to cancel.</p>
+<script type="module" src="app.js"></script></body></html>

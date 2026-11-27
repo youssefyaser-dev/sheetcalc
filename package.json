@@ -1,0 +1,1 @@
+{ "name": "sheetcalc", "version": "1.0.0", "description": "Spreadsheet engine: formula parser, ranges and functions, dependency tracking with cycle errors, and a small editable grid.", "type": "module", "scripts": { "test": "node --test", "start": "python3 -m http.server 8796" }, "license": "MIT" }
